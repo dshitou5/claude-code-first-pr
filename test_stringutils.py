@@ -12,3 +12,9 @@ def test_is_palindrome_false():
 
 def test_reverse_words():
     assert reverse_words("the quick brown fox") == "fox brown quick the"
+
+
+def test_count_vowels():
+    assert count_vowels("hello world") == 3
+    assert count_vowels("HELLO") == 2
+    assert count_vowels("xyz") == 0
